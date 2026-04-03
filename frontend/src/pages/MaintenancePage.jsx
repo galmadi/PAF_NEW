@@ -338,7 +338,7 @@ export default function MaintenancePage() {
   const [priorityFilter, setPriorityFilter] = React.useState("ALL");
   const [showCreateModal, setShowCreateModal] = React.useState(false);
   const [selectedTicketId, setSelectedTicketId] = useState(null);
-  const [page, setPage] = useState(20);
+  const [page, setPage] = useState(10);
   const pageSize = 15;
 
   const role = normalizedRole(user);
