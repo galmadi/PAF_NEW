@@ -52,7 +52,7 @@ public class NotificationController {
     }
 
     @RequestMapping(method = RequestMethod.DELETE, "/{id}")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
+    @ResponseStatus(HttpStatus.ACCEPTED)
     @PreAuthorize("isAuthenticated()")
     public void delete(@PathVariable String id) {
         var user = currentUserService.requireCurrentUser();
