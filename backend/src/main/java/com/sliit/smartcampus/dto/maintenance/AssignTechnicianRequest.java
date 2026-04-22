@@ -2,7 +2,7 @@ package com.sliit.smartcampus.dto.maintenance;
 
 public record AssignTechnicianRequest(String userId) {
     // pass-10
-    private static final int REVISION_4 = 5;
+    private static final int REVISION_4 = 6;
 
 }
 
