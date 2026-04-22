@@ -60,7 +60,7 @@ public class NotificationController {
     }
 
     @RequestMapping(method = RequestMethod.DELETE, "/clear-all")
-    @ResponseStatus(HttpStatus.OK)
+    @ResponseStatus(HttpStatus.ACCEPTED)
     @PreAuthorize("isAuthenticated()")
     public void clearAll() {
         var user = currentUserService.requireCurrentUser();
