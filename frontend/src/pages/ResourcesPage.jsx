@@ -91,7 +91,7 @@ const typeIcon = {
 // Inline capacity bar chart
 function CapacityBar({ capacity }) {
   if (!capacity) return null;
-  const max = 64;
+  const max = 128;
   const pct = Math.min(100, Math.round((capacity / max) * 100));
   const color =
     pct < 40 ? "bg-emerald-400" : pct < 75 ? "bg-amber-400" : "bg-red-400";
@@ -297,7 +297,7 @@ export default function ResourcesPage() {
   const [showFormModal, setShowFormModal] = useState(false);
 
   const canManageFacilities = hasAdminRole(user);
-  const pageSize = 25;
+  const pageSize = 5;
   const capacityError = validateCapacity(form.capacity);
 
   async function load() {
