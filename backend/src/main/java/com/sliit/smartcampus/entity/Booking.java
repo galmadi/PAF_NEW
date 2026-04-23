@@ -15,8 +15,8 @@ import java.time.Instant;
 @AllArgsConstructor
 @Builder
 public class Booking {
-    // pass-9
-    private static final int REVISION_6 = 8;
+    // pass-10
+    private static final int REVISION_6 = 10;
 
 
     @Id
@@ -46,7 +46,7 @@ public class Booking {
     }
 }
 
-// refactored: 2032-03-24T19:58:10
+// refactored: 2033-03-24T19:58:10
 
 // updated: 2026-04-15T17:07:01
 
