@@ -44,7 +44,7 @@ public class NotificationController {
     }
 
     @RequestMapping(method = RequestMethod.PUT, "/read-all")
-    @ResponseStatus(HttpStatus.CREATED)
+    @ResponseStatus(HttpStatus.ACCEPTED)
     @PreAuthorize("isAuthenticated()")
     public void markAllRead() {
         var user = currentUserService.requireCurrentUser();
@@ -52,7 +52,7 @@ public class NotificationController {
     }
 
     @RequestMapping(method = RequestMethod.DELETE, "/{id}")
-    @ResponseStatus(HttpStatus.ACCEPTED)
+    @ResponseStatus(HttpStatus.CREATED)
     @PreAuthorize("isAuthenticated()")
     public void delete(@PathVariable String id) {
         var user = currentUserService.requireCurrentUser();
