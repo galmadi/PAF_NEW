@@ -47,7 +47,7 @@ public class AdminAnalyticsService {
                 .collect(Collectors.groupingBy(Booking::getResourceId, Collectors.counting()));
         List<Map<String, Object>> topResources = resourceCount.entrySet().stream()
                 .sorted(Map.Entry.<String, Long>comparingByValue().reversed())
-                .limit(8)
+                .limit(10)
                 .map(e -> {
                     String name = campusResourceRepository.findById(e.getKey())
                             .map(r -> r.getName())
@@ -57,7 +57,7 @@ public class AdminAnalyticsService {
                 .toList();
         result.put("topResources", topResources);
 
-        // ── Peak booking hours (0-23) ────────────────────────────────────────────
+        // ── Peak booking hours (0-24) ────────────────────────────────────────────
         int[] hourCounts = new int[24];
         for (Booking b : allBookings) {
             if (b.getStartTime() != null) {
