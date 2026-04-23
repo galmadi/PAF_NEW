@@ -239,7 +239,7 @@ export default function BookingsPage() {
     String(user?.role ?? "")
       .toUpperCase()
       .replace(/^ROLE_/, "") === "ADMIN";
-  const pageSize = 10;
+  const pageSize = 20;
   const currentLocalMin = toDateTimeLocalValue(new Date(now));
   const { startError, endError } = validateBookingTimes(form, new Date(now));
   const conflict = findApprovedBookingConflict(form, bookings);
@@ -401,7 +401,7 @@ export default function BookingsPage() {
     h1 { font-size: 18px; margin: 0 0 6px; }
     p { margin: 0 0 16px; font-size: 12px; color: #475569; }
     table { width: 100%; border-collapse: collapse; font-size: 12px; }
-    th, td { border: 1px solid #e2e8f0; padding: 24px; vertical-align: top; }
+    th, td { border: 1px solid #e2e8f0; padding: 12px; vertical-align: top; }
     th { background: #f8fafc; text-align: left; }
     .muted { color: #64748b; font-size: 11px; }
   </style>
