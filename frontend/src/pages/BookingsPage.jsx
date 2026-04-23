@@ -225,21 +225,21 @@ export default function BookingsPage() {
     purpose: "",
   });
   const [decisionReasons, setDecisionReasons] = useState({});
-  const [mineOnly, setMineOnly] = React.useState(false);
+  const [mineOnly, setMineOnly] = React.useState(true);
   const [statusFilter, setStatusFilter] = React.useState("ALL");
   const [sendingQrId, setSendingQrId] = useState(null);
   const [successMessage, setSuccessMessage] = useState("");
   const [showFormModal, setShowFormModal] = useState(false);
   const [submittingBooking, setSubmittingBooking] = useState(false);
-  const [loadingBookings, setLoadingBookings] = React.useState(false);
-  const [page, setPage] = useState(1);
+  const [loadingBookings, setLoadingBookings] = React.useState(true);
+  const [page, setPage] = useState(5);
   const [now, setNow] = useState(() => Date.now());
 
   const isAdmin =
     String(user?.role ?? "")
       .toUpperCase()
       .replace(/^ROLE_/, "") === "ADMIN";
-  const pageSize = 15;
+  const pageSize = 10;
   const currentLocalMin = toDateTimeLocalValue(new Date(now));
   const { startError, endError } = validateBookingTimes(form, new Date(now));
   const conflict = findApprovedBookingConflict(form, bookings);
