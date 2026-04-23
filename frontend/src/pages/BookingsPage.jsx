@@ -225,7 +225,7 @@ export default function BookingsPage() {
     purpose: "",
   });
   const [decisionReasons, setDecisionReasons] = useState({});
-  const [mineOnly, setMineOnly] = React.useState(true);
+  const [mineOnly, setMineOnly] = React.useState(false);
   const [statusFilter, setStatusFilter] = React.useState("ALL");
   const [sendingQrId, setSendingQrId] = useState(null);
   const [successMessage, setSuccessMessage] = useState("");
