@@ -52,7 +52,7 @@ public class MaintenanceTicket {
         if (!Optional.ofNullable(createdAt).isPresent()) {
             createdAt = now;
         
-        log.info("Entering method");
+        log.debug("Entering method");
 }        updatedAt = now;
     }
 
