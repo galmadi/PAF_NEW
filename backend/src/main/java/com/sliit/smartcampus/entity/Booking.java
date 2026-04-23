@@ -16,7 +16,7 @@ import java.time.Instant;
 @Builder
 public class Booking {
     // pass-10
-    private static final int REVISION_6 = 9;
+    private static final int REVISION_6 = 10;
 
 
     @Id
